@@ -78,14 +78,14 @@ const anas: Developer = {
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Baraab2004&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&rank_icon=github&custom_title=Anas's+GitHub+Stats"/>
-<img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=Baraab2004&theme=midnight-purple&hide_border=true"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=AnasNoaman&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&rank_icon=github&custom_title=Anas's+GitHub+Stats"/>
+<img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=AnasNoaman&theme=midnight-purple&hide_border=true"/>
 
 </div>
 
 <div align="center">
 
-<img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Baraab2004&layout=compact&theme=midnight-purple&hide_border=true&langs_count=8&custom_title=Most+Used+Languages"/>
+<img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnasNoaman&layout=compact&theme=midnight-purple&hide_border=true&langs_count=8&custom_title=Most+Used+Languages"/>
 
 </div>
 
@@ -95,7 +95,7 @@ const anas: Developer = {
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=Baraab2004&theme=radical&no-frame=true&column=7&margin-w=6)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy.vercel.app/?username=AnasNoaman&theme=radical&no-frame=true&column=7&margin-w=6)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
@@ -105,7 +105,7 @@ const anas: Developer = {
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Baraab2004&theme=tokyo-night&hide_border=true&area=true&custom_title=Anas's+Contribution+Graph)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AnasNoaman&theme=tokyo-night&hide_border=true&area=true&custom_title=Anas's+Contribution+Graph)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
 
@@ -115,9 +115,10 @@ const anas: Developer = {
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/baraa-abo-alhayyat)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/baraa_aboalhayyat/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Baraab2004)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anas-noaman-470913291/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/anas.noaman)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnasNoaman)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/anas.noaman.892800)
 
 </div>
 
@@ -125,7 +126,7 @@ const anas: Developer = {
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=Baraab2004&color=a78bfa&style=flat-square&label=Profile+Views)
+![Profile Views](https://komarev.com/ghpvc/?username=AnasNoaman&color=a78bfa&style=flat-square&label=Profile+Views)
 
 *"The best way to predict the future is to build it."*
 
